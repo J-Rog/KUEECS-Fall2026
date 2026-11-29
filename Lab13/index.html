@@ -10,7 +10,47 @@
 flag.txt
 <b>$</b> cat flag.txt</pre></div>
 <h2> The Lab Files </h2>
-<a href="lab13.tar.gz.part-000" download>Lab 13 Files</a>
+<a href="https://github.com/J-Rog/KUEECS-Fall2026/releases/tag/lab13-v1" download>Lab 13 Files</a>
+
+<section>
+  <h2>Reassemble the Lab 13 VM</h2>
+
+  <p>Download all five numbered files, from <code>lab13.tar.gz.part-000</code>
+  through <code>lab13.tar.gz.part-004</code>, plus <code>lab13.tar.gz.sha256</code>.
+  Save all six files in your Downloads folder and keep their original names.</p>
+
+  <ol>
+    <li>
+      <p>Open a terminal on your Ubuntu computer and go to the Downloads folder:</p>
+      <pre><code>cd ~/Downloads</code></pre>
+    </li>
+    <li>
+      <p>Join the five parts into one archive:</p>
+      <pre><code>cat lab13.tar.gz.part-{000..004} &gt; lab13.tar.gz</code></pre>
+      <p>Bash expands <code>{000..004}</code> into the five filenames in order.
+      <code>cat</code> reads each part in that order, and <code>&gt;</code> writes
+      the combined bytes to <code>lab13.tar.gz</code>. This can take a few minutes.
+      Wait until the terminal prompt returns.</p>
+    </li>
+    <li>
+      <p>Verify the archive and extract it:</p>
+      <pre><code>sha256sum -c lab13.tar.gz.sha256 &amp;&amp; tar -xzvf lab13.tar.gz</code></pre>
+      <p>You should see <code>lab13.tar.gz: OK</code>, followed by the names of
+      the extracted files. The <code>&amp;&amp;</code> tells Bash to extract the
+      archive only if verification succeeds.</p>
+    </li>
+  </ol>
+
+  <p>If you see <code>No such file or directory</code>, run
+  <code>ls -1 lab13*</code> and check that you have all six downloads with
+  their original names. If verification says <code>FAILED</code>, check that
+  all downloads finished, then repeat steps 2 and 3.</p>
+
+  <p><strong>Disk space:</strong> Joining the parts creates another 8.5 GB
+  file. You also need space for the extracted VM.</p>
+</section>
+
+
 <h2>How the levels work</h2>
 <p>Each flag is the password for the next archive. Return to the directory containing the archives and use the course’s <code>unlock</code> command with the archive filename and the flag. Keep leading zeros when copying a flag.</p>
 <h2>When you get stuck</h2><p>Each level has a hint and suggested commands. Try <code>man ls</code> for a command manual or <code>help cd</code> for a Bash built-in. Press <code>q</code> to leave a manual page.</p><footer><a href="level-0.html">Begin Level 0</a></footer></main></div></body></html>
