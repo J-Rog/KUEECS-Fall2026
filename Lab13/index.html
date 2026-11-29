@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Labyrinth | Course guide</title><link rel="stylesheet" href="style.css">
+</head>
+<body><a class="skip" href="#main">Skip to lesson</a><header><div><a href="index.html"><b aria-hidden="true">[~]</b>Labyrinth</a><span>COURSE GUIDE</span></div></header><div class="layout"><aside><nav aria-label="Level navigation"><a href="index.html" aria-current="page">Overview</a><small>Challenge index</small><a href="level-0.html"><span>00</span>First flag</a><a href="level-1.html"><span>01</span>Hidden files</a><a href="level-2.html"><span>02</span>Long paths</a><a href="level-3.html"><span>03</span>Spaces in names</a><a href="level-4.html"><span>04</span>Search a poem</a><a href="level-5.html"><span>05</span>Find the reports</a><a href="level-6.html"><span>06</span>Compare snapshots</a><a href="level-7.html"><span>07</span>Build a pipeline</a><a href="level-8.html"><span>08</span>File permissions</a><a href="level-9.html"><span>09</span>Separate the streams</a><a href="level-10.html"><span>10</span>Strings in a binary</a><a href="level-11.html"><span>11</span>Inspect a section</a><a href="level-12.html"><span>12</span>Follow the pointers</a></nav></aside><main id="main"><p class="tag">Operating systems lab</p><h1>Labyrinth</h1><p class="lead">Learn the Linux shell, Bash, and C by finding your way through a sequence of locked directories.</p><h2>Getting started</h2><p>Boot the course VM and enter your student ID when the setup program asks. From the directory containing the levels, open Level 0 and read your first flag.</p><div class="terminal"><pre><b>$</b> cd level0
+<b>$</b> ls
+flag.txt
+<b>$</b> cat flag.txt</pre></div>
+<h2> The Lab Files </h2>
+<a href="lab13.tar.gz.part-000" download>Lab 13 Files</a>
+<h2>How the levels work</h2>
+<p>Each flag is the password for the next archive. Return to the directory containing the archives and use the course’s <code>unlock</code> command with the archive filename and the flag. Keep leading zeros when copying a flag.</p>
+<h2>When you get stuck</h2><p>Each level has a hint and suggested commands. Try <code>man ls</code> for a command manual or <code>help cd</code> for a Bash built-in. Press <code>q</code> to leave a manual page.</p><footer><a href="level-0.html">Begin Level 0</a></footer></main></div></body></html>
